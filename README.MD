@@ -26,3 +26,5 @@ quit — Exit the game
 AI USAGE
 AI helped me build game.rs section where if the player is fighting they cannot leave it during the fight.
 AI helped me structure world.rs correctly (I had issues with errors earlier)
+
+Loved this project! I have had own game ideas a while about wisps and ghosts so thats why I chose this "world" theme
